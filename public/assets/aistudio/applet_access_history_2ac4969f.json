@@ -1,0 +1,108 @@
+{
+  "applets": [{
+    "lastAccessTime": "2026-12-22T17:02:16.042926Z",
+    "firstAccessTime": "2026-12-22T14:33:02.448858Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "d7dc1f2d-22f3-4677-acc7-519556be7946"
+      }
+    },
+    "name": "Hi Page",
+    "description": "A simple page displaying the text hi.",
+    "runtimeType": 1
+  }, {
+    "lastAccessTime": "2026-12-22T17:02:03.859583Z",
+    "firstAccessTime": "2026-05-24T00:01:01.188163Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "d6166a24-91ad-4b49-a8de-4d5fc536f31a"
+      }
+    },
+    "name": "Astha Bazar 0.1",
+    "description": "A premium full-stack Bangla \u0026 English responsive mobile-first e-commerce shopping platform with responsive secure Admin Dashboard.",
+    "runtimeType": 1
+  }, {
+    "lastAccessTime": "2026-12-21T04:45:11.266937Z",
+    "firstAccessTime": "2026-12-20T18:12:07.680956Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "7256beee-32dd-4183-86dc-37bf013bad4e"
+      }
+    },
+    "name": "DISMaSX · শিক্ষক ব্যবস্থাপনা",
+    "description": "DISMaSX offline teacher management UI/UX prototype with bilingual Bangla/English interface, light and dark modes, teacher profiles, ID card preview, and interactive modals.",
+    "runtimeType": 1
+  }, {
+    "lastAccessTime": "2026-12-20T12:35:32.070558Z",
+    "firstAccessTime": "2026-12-20T12:21:05.661148Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "ede812c5-0663-424b-9671-36575680ed47"
+      }
+    },
+    "name": "হাজিরা খাতা",
+    "description": "হাজিরা খাতা — কর্মী পোর্টাল, ড্যাশবোর্ড, অ্যাপ ইনস্টল প্রম্পট এবং দৈনিক হাজিরা রেজিস্টার।"
+  }, {
+    "lastAccessTime": "2026-12-06T12:17:24.179596Z",
+    "firstAccessTime": "2026-05-30T06:02:18.238503Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "0f4ade70-4ba4-4343-a24c-a541df710338"
+      }
+    },
+    "name": "Astha Bazar",
+    "description": "A premium full-stack Bangla \u0026 English responsive mobile-first e-commerce shopping platform with responsive secure Admin Dashboard.",
+    "runtimeType": 1
+  }, {
+    "lastAccessTime": "2026-06-09T08:39:49.195438Z",
+    "firstAccessTime": "2026-05-16T16:25:05.763825Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "8f011494-0666-4dec-9374-869158ef1a97"
+      }
+    },
+    "name": "Ghorer Bazar Clone",
+    "description": "An organic food store selling premium honey, oil, and mangoes with a simple order system.",
+    "runtimeType": 1
+  }, {
+    "lastAccessTime": "2026-06-01T03:55:42.731822Z",
+    "firstAccessTime": "2026-05-23T23:56:33.595895Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "70a45ce6-4133-4055-ae7e-f63e10f94e35"
+      }
+    },
+    "name": "Secure Stealth Admin",
+    "description": "A login-free application with a hidden, database-backed admin panel for secure private management and customizable access credentials.",
+    "runtimeType": 1
+  }, {
+    "lastAccessTime": "2026-05-17T10:54:47.954987Z",
+    "firstAccessTime": "2026-05-17T10:49:31.889535Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "6d8a49f7-dd4b-43c0-bf83-6ff04bd4790a"
+      }
+    },
+    "name": "Veloz Shop",
+    "description": "A professional e-commerce platform with a modern UI and flash sales, inspired by Daraz."
+  }, {
+    "lastAccessTime": "2026-05-16T16:05:06.183821Z",
+    "firstAccessTime": "2026-05-16T16:02:02.820947Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "bfc8ef8e-4842-4984-bba6-4ef4dc5fb5a3"
+      }
+    },
+    "name": "Modern JS Portfolio",
+    "description": "A premium, responsive portfolio website built with React and JavaScript."
+  }]
+}

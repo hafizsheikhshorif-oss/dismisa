@@ -1,0 +1,6 @@
+{
+  "name": "BanglaMart Premium",
+  "description": "A premium full-stack Bangla & English responsive mobile-first e-commerce shopping platform with responsive secure Admin Dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
